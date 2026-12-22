@@ -31,4 +31,3 @@ Here is a quick guide to what I have built in this repository:
 
 ## 🌐 Connect with Me
 * **LinkedIn:** [https://www.linkedin.com/in/khyaliram-ai/](https://www.linkedin.com/in/khyaliram-ai/)
-* **Email:** joinisaini5@gmail.com
